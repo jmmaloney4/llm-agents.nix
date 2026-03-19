@@ -33,7 +33,7 @@ rustPlatform.buildRustPackage {
     "--package"
     "fabro-cli"
     "--features"
-    "sleep_inhibitor"
+    "server,exedev,sleep_inhibitor"
   ];
 
   nativeBuildInputs = [
