@@ -110,6 +110,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>fabro</strong> - Open source dark software factory for expert engineers</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://github.com/fabro-sh/fabro
+- **Usage**: `nix run github:numtide/llm-agents.nix#fabro -- --help`
+- **Nix**: [packages/fabro/package.nix](packages/fabro/package.nix)
+
+</details>
+<details>
 <summary><strong>forge</strong> - AI-Enhanced Terminal Development Environment - A comprehensive coding agent that integrates AI capabilities with your development environment</summary>
 
 - **Source**: binary
