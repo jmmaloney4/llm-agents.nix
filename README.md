@@ -120,6 +120,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>fabro-web</strong> - Web UI for the Fabro server</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://github.com/fabro-sh/fabro
+- **Usage**: `nix run github:numtide/llm-agents.nix#fabro-web -- --help`
+- **Nix**: [packages/fabro-web/package.nix](packages/fabro-web/package.nix)
+
+</details>
+<details>
 <summary><strong>forge</strong> - AI-Enhanced Terminal Development Environment - A comprehensive coding agent that integrates AI capabilities with your development environment</summary>
 
 - **Source**: binary
